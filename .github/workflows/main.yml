@@ -1,4 +1,4 @@
-name: Check Center Parcs Price
+name: Center Parcs Price Watch
 
 on:
   schedule:
@@ -16,6 +16,7 @@ jobs:
         with:
           python-version: "3.11"
 
-      - run: pip install requests beautifulsoup4
+      - run: pip install playwright
+      - run: playwright install chromium
 
       - run: python watch.py
